@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Securefire Innovations</title><meta name="description" content="Contact Securefire Innovations for buyer enquiries, product evaluations, partnerships and investor discussions."><meta name="theme-color" content="#061d38">
+<link rel="stylesheet" href="assets/style.css">
+<style>
+.copyright-line{margin:14px auto 0;padding-top:12px;border-top:1px solid rgba(255,255,255,.22);color:#d7e1ec;font-size:12px;line-height:1.5;text-align:center;letter-spacing:.02em}
+.copyright-footer{background:#061d38;padding:18px 16px}
+</style>
+
+
+<style id="office-phone-style">
+.office-phone a,.office-phone-footer a{color:inherit;text-decoration:none;font-weight:600;white-space:nowrap}
+.office-phone a:hover,.office-phone-footer a:hover{text-decoration:underline}
+.office-phone-footer{text-align:center;padding:8px 14px;color:inherit;font-size:13px}
+@media(max-width:760px){.office-phone{display:inline-block;margin-left:8px}.office-phone-footer{font-size:12px}}
+</style>
+
+</head><body>
+<div class="topline"><div class="wrap"><span class="tagline">Safer People. Safer Tomorrow.</span><span>✉ securefire.innovations@gmail.com <span class="office-phone"><a href="tel:+919540700101">Office: +91 95407 00101</a></span></span></div></div>
+<header class="site-header"><div class="wrap nav"><a class="brand" href="index.html"><img src="assets/securefire-logo.jpg" alt="Securefire Innovations"></a>
+<button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" onclick="const n=this.nextElementSibling;const o=n.classList.toggle('open');this.setAttribute('aria-expanded',o?'true':'false');this.setAttribute('aria-label',o?'Close navigation':'Open navigation')">☰</button>
+<nav class="nav-links" aria-label="Main navigation"><a href="index.html" class="">Home</a><a href="about.html" class="">About Us</a><div class="nav-dropdown">
+<a href="products.html" class="active nav-products-link" aria-haspopup="true" aria-expanded="false">Products <span class="nav-caret">▾</span></a>
+<div class="nav-dropdown-menu" aria-label="Product categories">
+<a href="products.html#fsh">FSH Optical Visor (FSH2k)</a>
+<a href="products.html#tifi">TiFi Extreme Fire Entry Suit</a>
+<a href="products.html#bamoora">Bamoora Aluminized Proximity Suit</a>
+<a href="products.html#metara">Metara Suit &amp; FR Dungaree</a>
+<a href="products.html#gloves">Agnaantak Thermal Gloves</a>
+<a href="products.html#shelters">TiFi Portable Shelters &amp; Blankets</a>
+<a href="fr-furnishing.html">FR Furnishings &amp; Automated Curtains</a>
+</div></div><a href="technology.html" class="">Technology & Testing</a><a href="applications.html" class="">Applications</a><a href="fr-furnishing.html" class="">FR Furnishings</a><a href="contact.html" class="active">Contact</a></nav><a class="nav-cta" href="contact.html">Enquiry / Connect</a></div></header>
+<main>
+<section class="page-hero"><div class="wrap"><div class="kicker">Contact Securefire</div><h1>Discuss a Product Evaluation or Collaboration</h1><p>Connect with Securefire Innovations for product enquiries, institutional evaluations, research partnerships and investor discussions.</p></div></section>
+<section class="section" id="contact"><div class="wrap content-grid">
+<div class="info-card"><h3>Buyer & institutional enquiries</h3><p>Share your application, operating environment, product interest and evaluation requirements.</p><p><a class="more" href="mailto:securefire.innovations@gmail.com?subject=Product%20Enquiry">Email product enquiry →</a></p></div>
+<div class="info-card"><h3>Investor & strategic connect</h3><p>For investment discussions, strategic partnerships and institutional collaboration.</p><p><a class="more" href="mailto:securefire.innovations@gmail.com?subject=Investor%20and%20Strategic%20Connect">Email investor connect →</a></p></div>
+<div class="info-card"><h3>Company contact</h3><p><b>Securefire Innovations Private Limited</b><br>Mathura, Uttar Pradesh, India</p><p>securefire.innovations@gmail.com</p></div>
+<div class="info-card"><h3>Request a discussion</h3><form id="securefire-enquiry-form" onsubmit="return openSecurefireEmail(event)"><div class="form-grid">
+<div class="field"><label for="name">Name</label><input id="name" name="Name" required></div><div class="field"><label for="org">Organisation</label><input id="org" name="Organisation"></div>
+<div class="field"><label for="email">Email</label><input id="email" name="Email" type="email" required></div><div class="field"><label for="interest">Enquiry type</label><select id="interest" name="Enquiry type"><option>Product enquiry</option><option>Institutional evaluation</option><option>Research collaboration</option><option>Investor connect</option></select></div>
+<div class="field full"><label for="message">Message</label><textarea id="message" name="Message" required></textarea></div><div class="field full"><button class="btn" type="submit">Submit Enquiry</button></div></div></form><p class="small">After clicking Submit Enquiry, Gmail will open with your completed enquiry addressed to Securefire Innovations. Please press Send in Gmail to deliver it.</p>
+<script>
+function openSecurefireEmail(event) {
+  event.preventDefault();
+  const form = document.getElementById('securefire-enquiry-form');
+  if (!form.reportValidity()) return false;
+  const data = new FormData(form);
+  const subject = 'New Website Enquiry - Securefire Innovations';
+  const body = [
+    'Name: ' + (data.get('Name') || ''),
+    'Organisation: ' + (data.get('Organisation') || ''),
+    'Email: ' + (data.get('Email') || ''),
+    'Enquiry type: ' + (data.get('Enquiry type') || ''),
+    '', 'Message:', (data.get('Message') || '')
+  ].join('
+');
+  const gmailUrl = 'https://mail.google.com/mail/?view=cm&fs=1&to=securefire.innovations@gmail.com&su=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+  window.location.href = gmailUrl;
+  return false;
+}
+</script></div>
+</div></section>
+</main>
+<footer><div class="wrap foot"><div><b>SECUREFIRE INNOVATIONS PRIVATE LIMITED</b><div class="small">Innovative Solutions for Heat & Fire Management · Protect | Prevent | Enable</div></div>
+<div>securefire.innovations@gmail.com<div class="small">India</div></div>
+<div class="small">© 2026 Securefire Innovations Pvt. Ltd.</div></div><p class="copyright-line">© 2026 Securefire Innovations Pvt. Ltd. All Rights Reserved.</p>
+<p class="office-phone-footer"><a href="tel:+919540700101">Office: +91 95407 00101</a></p>
+</footer><script src="assets/product-dropdown.js" defer></script></body></html>
